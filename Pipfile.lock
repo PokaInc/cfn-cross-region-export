@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "10e6fc06740e03289a80d7f8ad10fac7ed829933aefc3f8bab5d472f0ec17002"
+            "sha256": "e68b322397c99a5ef9b2f6ae87133172b2fa4eb06f56e032c973cb8c73897025"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -46,12 +46,11 @@
         },
         "certifi": {
             "hashes": [
-                "sha256:73191c47aaa79da394e8fee2dbc2ec827432cab56311122c9e47abf79e390f62",
-                "sha256:b9995d97b64d0431a5af837d8ca8cd6238104d1f319f04bd93ea43124d6c861e"
+                "sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+                "sha256:af1cb240a8133f105aa52684a3a3258339d7f2fd0bd4e2812698ff5cf5588c4e"
             ],
-            "index": "pypi",
             "markers": "python_version >= '3.7'",
-            "version": "==2026.10.18"
+            "version": "==2026.11.20"
         },
         "charset-normalizer": {
             "hashes": [
@@ -277,12 +276,12 @@
         },
         "sentry-sdk": {
             "hashes": [
-                "sha256:0bcfa6928ea5adbb89591858b514d27adac27c7a3cccc31b20ed10e0b09eda9e",
-                "sha256:4a2ab97b16e4693c325ab361c7bbbb346dbc7d0bc0150922d795a25bac8d5280"
+                "sha256:f70e3b7e789e2bfbb8d5614615037ab73303647aa7f782cc442452c6289696d7",
+                "sha256:feb0c131d2e497842e968f13363ef5f065f61d2517be005328766bc00e28e4b8"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.6'",
-            "version": "==2.73.0"
+            "markers": "python_version >= '3.7'",
+            "version": "==3.0.1"
         },
         "six": {
             "hashes": [
@@ -306,7 +305,6 @@
                 "sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
                 "sha256:63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
             ],
-            "index": "pypi",
             "markers": "python_version >= '3.10'",
             "version": "==2.8.0"
         }
