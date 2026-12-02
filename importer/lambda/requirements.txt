@@ -1,6 +1,6 @@
 -i https://pypi.org/simple
-boto3==1.43.121; python_version >= '3.10'
-botocore==1.43.121; python_version >= '3.10'
+boto3==1.44.13; python_version >= '3.10'
+botocore==1.44.13; python_version >= '3.10'
 certifi==2026.11.20; python_version >= '3.7'
 charset-normalizer==3.5.3; python_version >= '3.7'
 idna==3.20; python_version >= '3.9'

@@ -5,8 +5,8 @@ name = "pypi"
 
 [packages]
 tenacity = "==9.2.1"
-boto3 = "==1.43.121"
-botocore = "==1.43.121"
+boto3 = "==1.44.13"
+botocore = "==1.44.13"
 requests = "==2.34.2"
 sentry-sdk = "==3.0.2"
 
