@@ -1,5 +1,6 @@
 import hashlib
 import json
+import logging
 import os
 from uuid import uuid4
 
@@ -7,9 +8,13 @@ import boto3
 import botocore
 import sentry_sdk
 from sentry_sdk.integrations.aws_lambda import AwsLambdaIntegration
+from sentry_sdk.integrations.logging import LoggingIntegration
 from tenacity import retry, retry_if_exception_type, stop_after_attempt, wait_fixed
 
-sentry_sdk.init(integrations=[AwsLambdaIntegration(timeout_warning=True)])
+sentry_sdk.init(
+    integrations=[AwsLambdaIntegration(timeout_warning=True), LoggingIntegration(event_level=logging.ERROR)],
+    data_collection={"stack_frame_variables": {"mode": "denylist"}},
+)
 
 MAX_OUTPUTS_PER_TEMPLATE = 200
 
